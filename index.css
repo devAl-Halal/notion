@@ -632,7 +632,15 @@ select{
     content: '✖';
 }
 .acme-page .figma{
-     grid-template-columns: repeat(5, 1fr);
+     grid-template-columns: repeat(3, 1fr);
+}
+.trus {
+    grid-column: 1 / 4;
+    
+    text-align: center;
+}
+.acme-page .figma p{
+    font-size: 30px;
 }
 .product{
     display: grid;
@@ -682,6 +690,9 @@ select{
 @media (max-width:480px){
     .acme-page .figma{
      grid-template-columns: repeat(3, 1fr);
+}
+.show{
+    display: none;
 }
 .btn{
     flex-direction: column;
